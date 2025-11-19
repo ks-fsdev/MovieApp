@@ -16,7 +16,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/:id" element={<Details />} />
-        <Route path="/search:query" element={<Search />} />
+        <Route path="/search/:query" element={<Search />} />
       </Routes>
     </>
   );

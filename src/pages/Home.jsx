@@ -23,7 +23,7 @@ function Home() {
       Loading movies...
     </div>
   ) : (
-    <div className="p-3 md:p-7 flex flex-wrap gap-5 w-[90vw] mx-auto justify-around">
+    <div className="p-3 md:p-7 flex flex-wrap gap-5 w-[90vw] my-10 md:my-0 mx-auto justify-around">
       {movies.map((movie) => (
         <Moviecard
           key={movie.id}

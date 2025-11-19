@@ -21,7 +21,6 @@ function Details() {
       .get(`https://www.omdbapi.com/?i=${imdbId}&apikey=97a31c`)
       .then((data) => {
         setImdb(data.data);
-        console.log(data.data);
       });
   }, [imdbId]);
 
